@@ -56,6 +56,18 @@ return {
     window = {
       width = 32,
       mappings = {
+        -- Yazi-style folder navigation: 'l' expands a folder, 'h' closes it (or parent)
+        ["l"] = {
+          function(state)
+            local node = state.tree:get_node()
+            if not node then return end
+            if node.type == "directory" and not node:is_expanded() then
+              require("neo-tree.sources.filesystem.commands").toggle_node(state)
+            end
+          end,
+          desc = "Expand folder",
+        },
+        ["h"] = "close_node",
         -- Press 'o' on any file to open it in the main editor without leaving Neo-tree
         ["o"] = {
           function(state)
