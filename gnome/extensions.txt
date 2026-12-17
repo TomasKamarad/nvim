@@ -1,0 +1,15 @@
+color-picker@tuberry
+Vitals@CoreCoding.com
+three-finger-show-desktop@theDavidCoen.github.io
+todozen@irtesaam.github.io
+nightthemeswitcher@romainvigier.fr
+clipboard-indicator@tudmotu.com
+gsconnect@andyholmes.github.io
+ding@rastersoft.com
+snapd-prompting@canonical.com
+snapd-search-provider@canonical.com
+tiling-assistant@ubuntu.com
+ubuntu-appindicators@ubuntu.com
+ubuntu-dock@ubuntu.com
+web-search-provider@ubuntu.com
+blur-my-shell@aunetx

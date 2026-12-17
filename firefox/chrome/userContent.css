@@ -1,0 +1,32 @@
+/* Catppuccin Mocha for internal Firefox pages (New Tab, Home, Blank) */
+@-moz-document url("about:newtab"), url("about:home"), url("about:blank") {
+  :root {
+    color-scheme: dark !important;
+    --newtab-background-color: #1e1e2e !important;
+    --newtab-background-color-secondary: #313244 !important;
+    --newtab-text-primary-color: #cdd6f4 !important;
+    --newtab-text-secondary-color: #a6adc8 !important;
+    --newtab-primary-action-background: #cba6f7 !important;
+    --newtab-primary-action-text-color: #11111b !important;
+    --newtab-element-hover-color: #45475a !important;
+    --newtab-element-active-color: #585b70 !important;
+    --newtab-border-color: #45475a !important;
+    --newtab-wordmark-color: #cdd6f4 !important;
+  }
+
+  body,
+  html {
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  .search-wrapper .search-handoff-button {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border: 1px solid #45475a !important;
+  }
+
+  .search-wrapper .search-handoff-button .fake-textbox {
+    color: #a6adc8 !important;
+  }
+}

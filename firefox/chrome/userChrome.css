@@ -1,0 +1,109 @@
+/* Catppuccin Mocha Firefox Theme */
+:root {
+  color-scheme: dark !important;
+
+  --ctp-crust: #11111b;
+  --ctp-mantle: #181825;
+  --ctp-base: #1e1e2e;
+  --ctp-surface0: #313244;
+  --ctp-surface1: #45475a;
+  --ctp-subtext0: #a6adc8;
+  --ctp-text: #cdd6f4;
+  --ctp-mauve: #cba6f7;
+  --ctp-blue: #89b4fa;
+
+  --toolbar-bgcolor: var(--ctp-base) !important;
+  --toolbar-color: var(--ctp-text) !important;
+  --lwt-accent-color: var(--ctp-mantle) !important;
+  --lwt-text-color: var(--ctp-text) !important;
+  --tabpanel-background-color: var(--ctp-base) !important;
+  --chrome-content-separator-color: var(--ctp-surface0) !important;
+  --toolbar-field-background-color: var(--ctp-surface0) !important;
+  --toolbar-field-color: var(--ctp-text) !important;
+  --toolbar-field-focus-background-color: var(--ctp-surface0) !important;
+  --toolbar-field-focus-color: var(--ctp-text) !important;
+  --toolbar-field-border-color: transparent !important;
+  --toolbar-field-focus-border-color: var(--ctp-mauve) !important;
+  --urlbar-popup-url-color: var(--ctp-blue) !important;
+  --arrowpanel-background: var(--ctp-mantle) !important;
+  --arrowpanel-color: var(--ctp-text) !important;
+  --arrowpanel-border-color: var(--ctp-surface1) !important;
+  --tab-selected-bgcolor: var(--ctp-surface0) !important;
+  --tab-selected-textcolor: var(--ctp-text) !important;
+  --sidebar-background-color: var(--ctp-mantle) !important;
+  --sidebar-text-color: var(--ctp-text) !important;
+  --sidebar-border-color: var(--ctp-surface0) !important;
+}
+
+/* Main window, toolbars & left sidebar */
+#main-window,
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+#sidebar-main,
+#sidebar-box,
+#sidebar-header,
+sidebar-main {
+  background-color: var(--ctp-mantle) !important;
+  color: var(--ctp-text) !important;
+  fill: var(--ctp-text) !important;
+  border-color: var(--ctp-surface0) !important;
+}
+
+#nav-bar {
+  background-color: var(--ctp-base) !important;
+}
+
+/* Tabs */
+.tabbrowser-tab {
+  color: var(--ctp-subtext0) !important;
+}
+
+.tabbrowser-tab[selected="true"] {
+  color: var(--ctp-text) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-background {
+  background-color: var(--ctp-surface0) !important;
+  border-bottom: 2px solid var(--ctp-mauve) !important;
+  border-radius: 6px !important;
+}
+
+.tabbrowser-tab:hover:not([selected="true"]) .tab-background {
+  background-color: rgba(49, 50, 68, 0.5) !important;
+  border-radius: 6px !important;
+}
+
+/* URL Bar */
+#urlbar-background {
+  background-color: var(--ctp-surface0) !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--ctp-surface1) !important;
+}
+
+#urlbar-input,
+#urlbar-input::placeholder {
+  color: var(--ctp-text) !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background {
+  background-color: var(--ctp-mantle) !important;
+  border-color: var(--ctp-mauve) !important;
+}
+
+.urlbarView {
+  background-color: var(--ctp-mantle) !important;
+  color: var(--ctp-text) !important;
+}
+
+.urlbarView-row[selected] {
+  background-color: var(--ctp-surface0) !important;
+}
+
+/* Context menus */
+menupopup {
+  --panel-background: var(--ctp-mantle) !important;
+  --panel-color: var(--ctp-text) !important;
+  --panel-border-color: var(--ctp-surface1) !important;
+}

@@ -1,0 +1,192 @@
+[blur-my-shell]
+settings-version=15
+
+[blur-my-shell/appfolder]
+override-background=true
+style-dialogs=0
+
+[blur-my-shell/applications]
+blur=true
+blur-menus=false
+corner-when-maximized=false
+enable-all=false
+opacity=212
+pipeline='pipeline_default'
+pipeline-dark='pipeline_default'
+pipeline-light='pipeline_default_light'
+whitelist=['firefox_firefox']
+
+[blur-my-shell/dash-to-dock]
+blur=false
+style-dash-to-dock=2
+
+[blur-my-shell/overview]
+override-overview-component-style=true
+style-components=3
+
+[blur-my-shell/panel]
+contrast-panel=false
+pipeline='pipeline_default'
+pipeline-dark='pipeline_default'
+pipeline-light='pipeline_default_light'
+
+[blur-my-shell/popup]
+style-popup=2
+
+[clipboard-indicator]
+blink-icon-on-copy=true
+confirm-clear=false
+move-item-first=true
+pinned-on-bottom=false
+
+[color-picker]
+color-history=[uint32 3684408, 2378344]
+
+[dash-to-dock]
+always-center-icons=false
+apply-custom-theme=false
+apply-glossy-effect=false
+background-color='rgb(255,255,255)'
+background-opacity=0.0
+custom-background-color=false
+custom-theme-customize-running-dots=false
+custom-theme-running-dots-border-color='rgb(255,255,255)'
+custom-theme-running-dots-color='rgb(255,255,255)'
+custom-theme-shrink=false
+dash-max-icon-size=36
+disable-overview-on-startup=true
+dock-fixed=false
+dock-position='BOTTOM'
+extend-height=false
+height-fraction=0.90000000000000002
+icon-size-fixed=true
+intellihide-mode='ALL_WINDOWS'
+preferred-monitor=-2
+preferred-monitor-by-connector='primary'
+preview-size-scale=0.0
+running-indicator-dominant-color=true
+running-indicator-style='BINARY'
+show-apps-always-in-the-edge=true
+transparency-mode='FIXED'
+unity-backlit-items=false
+workspace-agnostic-urgent-windows=true
+
+[dash-to-panel]
+animate-appicon-hover-animation-extent={'RIPPLE': 4, 'PLANK': 4, 'SIMPLE': 1}
+dot-position='BOTTOM'
+extension-version=73
+hotkeys-overlay-combo='TEMPORARILY'
+panel-anchors='{"BOE-0x00000000":"MIDDLE"}'
+panel-element-positions='{}'
+panel-lengths='{}'
+panel-positions='{}'
+panel-sizes='{}'
+prefs-opened=false
+window-preview-title-position='TOP'
+
+[ding]
+check-x11wayland=true
+show-link-emblem=true
+
+[gsconnect]
+devices=['6a102ec878734ab3ba51c14038662770']
+discoverable=true
+enabled=true
+keep-alive-when-locked=true
+missing-openssl=false
+name='tomas-HP-EliteBook-840-14-inch-G'
+show-indicators=false
+
+[gsconnect/device/6a102ec878734ab3ba51c14038662770]
+certificate-pem='-----BEGIN CERTIFICATE-----\nMIIBjDCCATGgAwIBAgIBATAKBggqhkjOPQQDBDBPMSkwJwYDVQQDDCA2YTEwMmVj\nODc4NzM0YWIzYmE1MWMxNDAzODY2Mjc3MDEUMBIGA1UECwwLS0RFIENvbm5lY3Qx\nDDAKBgNVBAoMA0tERTAeFw0yNTEwMTQyMjAwMDBaFw0zNjEwMTQyMjAwMDBaME8x\nKTAnBgNVBAMMIDZhMTAyZWM4Nzg3MzRhYjNiYTUxYzE0MDM4NjYyNzcwMRQwEgYD\nVQQLDAtLREUgQ29ubmVjdDEMMAoGA1UECgwDS0RFMFkwEwYHKoZIzj0CAQYIKoZI\nzj0DAQcDQgAEJpBL4xgsR6h9+ci1shZUyVtS0Pm3+cJd6jR0VQ5ymB8wBhLEfIbA\nhxDRSj6JTTyhBFWKnboZea61LeE22BJ+NjAKBggqhkjOPQQDBANJADBGAiEAs95e\nN1BR1G/9K5hW3HZkrdOR9PeHdlulBtpnlcmbIvMCIQDHeB6zY9Nl+RU7GkoBdz/9\nVZ5dAqXtfB1mewoNITE1Dw==\n-----END CERTIFICATE-----\n'
+incoming-capabilities=['kdeconnect.battery', 'kdeconnect.clipboard', 'kdeconnect.clipboard.connect', 'kdeconnect.connectivity_report', 'kdeconnect.contacts.request_all_uids_timestamps', 'kdeconnect.contacts.request_vcards_by_uid', 'kdeconnect.findmyphone.request', 'kdeconnect.mousepad.keyboardstate', 'kdeconnect.mousepad.request', 'kdeconnect.mpris', 'kdeconnect.mpris.request', 'kdeconnect.notification', 'kdeconnect.notification.action', 'kdeconnect.notification.reply', 'kdeconnect.notification.request', 'kdeconnect.ping', 'kdeconnect.runcommand', 'kdeconnect.runcommand.output', 'kdeconnect.sftp.request', 'kdeconnect.share.request', 'kdeconnect.share.request.update', 'kdeconnect.shareinputdevices.request', 'kdeconnect.sms.request', 'kdeconnect.sms.request_attachment', 'kdeconnect.sms.request_conversation', 'kdeconnect.sms.request_conversations', 'kdeconnect.systemvolume', 'kdeconnect.telephony.request_mute']
+last-connection='lan://10.75.129.133:1716'
+name='Galaxy Tab S7 FE'
+outgoing-capabilities=['kdeconnect.battery', 'kdeconnect.clipboard', 'kdeconnect.clipboard.connect', 'kdeconnect.connectivity_report', 'kdeconnect.contacts.response_uids_timestamps', 'kdeconnect.contacts.response_vcards', 'kdeconnect.digitizer', 'kdeconnect.digitizer.session', 'kdeconnect.findmyphone.request', 'kdeconnect.mousepad.echo', 'kdeconnect.mousepad.keyboardstate', 'kdeconnect.mousepad.request', 'kdeconnect.mpris', 'kdeconnect.mpris.request', 'kdeconnect.notification', 'kdeconnect.notification.request', 'kdeconnect.ping', 'kdeconnect.presenter', 'kdeconnect.runcommand.request', 'kdeconnect.sftp', 'kdeconnect.share.request', 'kdeconnect.shareinputdevices', 'kdeconnect.sms.attachment_file', 'kdeconnect.sms.messages', 'kdeconnect.systemvolume.request', 'kdeconnect.telephony']
+paired=true
+supported-plugins=['battery', 'clipboard', 'connectivity_report', 'contacts', 'findmyphone', 'mousepad', 'mpris', 'notification', 'ping', 'presenter', 'runcommand', 'sftp', 'share', 'sms', 'systemvolume', 'telephony']
+type='tablet'
+
+[gsconnect/device/6a102ec878734ab3ba51c14038662770/plugin/battery]
+custom-battery-notification-value=uint32 80
+
+[gsconnect/device/6a102ec878734ab3ba51c14038662770/plugin/clipboard]
+receive-content=false
+send-content=true
+
+[gsconnect/device/6a102ec878734ab3ba51c14038662770/plugin/notification]
+applications='{"Printers":{"iconName":"org.gnome.Settings-printers-symbolic","enabled":true},"Events and Tasks Reminders":{"iconName":"org.gnome.Evolution-alarm-notify","enabled":true},"Solaar":{"iconName":"solaar","enabled":true},"Zenity":{"iconName":"application-x-executable","enabled":true},"Snapd User Session Agent":{"iconName":"/usr/share/snapd/snapcraft-logo-bird.svg","enabled":true},"Disks":{"iconName":"org.gnome.DiskUtility","enabled":true},"Date & Time":{"iconName":"org.gnome.Settings-time-symbolic","enabled":true},"Online Accounts":{"iconName":"org.gnome.goa-daemon-symbolic","enabled":true},"Rhythmbox":{"iconName":"org.gnome.Rhythmbox3","enabled":true},"Disk Usage Analyzer":{"iconName":"org.gnome.baobab","enabled":true},"Power":{"iconName":"org.gnome.Settings-power-symbolic","enabled":true},"Color Management":{"iconName":"org.gnome.Settings-color-symbolic","enabled":true},"Backups":{"iconName":"org.gnome.DejaDup","enabled":true},"Files":{"iconName":"org.gnome.Nautilus","enabled":true},"Clocks":{"iconName":"org.gnome.clocks","enabled":true},"File Roller":{"iconName":"org.gnome.FileRoller","enabled":true},"discord":{"iconName":"","enabled":true},"Thunderbird":{"iconName":"","enabled":true},"Terminal":{"iconName":"org.gnome.Ptyxis-symbolic","enabled":true},"myNoise":{"iconName":"","enabled":true},"Waydroid Updater":{"iconName":"","enabled":true},"update-notifier":{"iconName":"system-software-update","enabled":true},"kitty":{"iconName":"/home/tomas/.local/kitty.app/lib/kitty/logo/kitty.png","enabled":true},"App Updates":{"iconName":"/snap/snapd-desktop-integration/current/usr/share/icons/hicolor/scalable/apps/app-center.svg","enabled":true},"Antigravity":{"iconName":"","enabled":true},"Characters":{"iconName":"org.gnome.Characters","enabled":true}}'
+
+[gsconnect/device/6a102ec878734ab3ba51c14038662770/plugin/share]
+receive-directory='/home/tomas/Downloads'
+
+[gsconnect/messaging]
+window-maximized=true
+window-size=(640, 480)
+
+[gsconnect/preferences]
+window-maximized=false
+window-size=(878, 550)
+
+[nightthemeswitcher/commands]
+enabled=true
+
+[nightthemeswitcher/time]
+location=(49.746668377655887, 18.626100000000001)
+manual-schedule=false
+nightthemeswitcher-ondemand-keybinding=['<Shift><Super>t']
+offset=1.0
+sunrise=8.6286871422888964
+sunset=14.75543244435589
+
+[tiling-assistant]
+activate-layout0=@as []
+activate-layout1=@as []
+activate-layout2=@as []
+activate-layout3=@as []
+auto-tile=@as []
+center-window=@as []
+debugging-free-rects=@as []
+debugging-show-tiled-rects=@as []
+default-move-mode=0
+dynamic-keybinding-behavior=0
+focus-hint=0
+focus-hint-color='rgb(203,67,20)'
+last-version-installed=54
+overridden-settings={'org.gnome.mutter.edge-tiling': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-left': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-right': <@mb nothing>}
+restore-window=['<Super>Down']
+search-popup-layout=@as []
+tile-bottom-half=['<Super>KP_2']
+tile-bottom-half-ignore-ta=@as []
+tile-bottomleft-quarter=['<Super>KP_1']
+tile-bottomleft-quarter-ignore-ta=@as []
+tile-bottomright-quarter=['<Super>KP_3']
+tile-bottomright-quarter-ignore-ta=@as []
+tile-edit-mode=@as []
+tile-left-half=['<Super>Left', '<Super>KP_4']
+tile-left-half-ignore-ta=@as []
+tile-maximize=['<Super>Up', '<Super>KP_5']
+tile-maximize-horizontally=@as []
+tile-maximize-vertically=@as []
+tile-right-half=['<Super>Right', '<Super>KP_6']
+tile-right-half-ignore-ta=@as []
+tile-top-half=['<Super>KP_8']
+tile-top-half-ignore-ta=@as []
+tile-topleft-quarter=['<Super>KP_7']
+tile-topleft-quarter-ignore-ta=@as []
+tile-topright-quarter=['<Super>KP_9']
+tile-topright-quarter-ignore-ta=@as []
+tiling-popup-all-workspace=true
+toggle-always-on-top=@as []
+toggle-tiling-popup=@as []
+
+[todozen]
+todos=['{"name":"How did i edit the max batery duget fro -1 opt it must be wrong no?","isDone":false}', '{"name":"6. DPL prep for the hw 4","isDone":false}', '{"name":"5. understand the curen greedy search","isDone":false}', '{"name":"4. MRS dive deeper into the A*, dijsktar, understand the egenric concepts","isDone":false}', '{"name":"2. MRS implement the selected operators to mutlidepo","isDone":false}', '{"name":"1. MRS - look at the operators read some paper","isDone":false}', '{"name":"3. KDS finish unit tests","isDone":false}']
+
+[vitals]
+hot-sensors=['__network-rx_max__', '_voltage_bat0_in0_', '_memory_usage_']
+icon-style=0
+memory-colors=@as []
+menu-centered=false
+position-in-panel=0
+use-higher-precision=false

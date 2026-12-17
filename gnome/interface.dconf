@@ -1,0 +1,13 @@
+[/]
+accent-color='orange'
+clock-show-seconds=true
+clock-show-weekday=true
+color-scheme='default'
+document-font-name='JetBrainsMono Nerd Font 11'
+enable-hot-corners=false
+font-name='JetBrainsMono Nerd Font 11'
+gtk-enable-primary-paste=false
+gtk-theme='dg-adw-gtk3-lightblue-dark'
+icon-theme='Yaru-dark'
+monospace-font-name='JetBrainsMono Nerd Font Mono 11'
+show-battery-percentage=true
