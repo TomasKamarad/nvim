@@ -1,0 +1,99 @@
+# ~/.config/yazi/theme.toml
+# High-Contrast Tokyo Night Neon (designed for translucent Kitty)
+
+[mgr]
+cwd = { fg = "#00e5ff", bold = true }
+
+# Hovered / selected file bar (high-contrast cyan-blue fill with dark bold text)
+hovered         = { fg = "#0b0d14", bg = "#00e5ff", bold = true }
+preview_hovered = { fg = "#ffffff", bg = "#29324d", bold = true }
+
+# Find & Filter highlights
+find_keyword  = { fg = "#0b0d14", bg = "#ffcb47", bold = true }
+find_position = { fg = "#ff5572", bg = "reset", bold = true }
+
+# Markers (selected / yanked / cut files)
+marker_selected = { fg = "#3ef08e", bg = "#3ef08e" }
+marker_copied   = { fg = "#ffcb47", bg = "#ffcb47" }
+marker_cut      = { fg = "#ff5572", bg = "#ff5572" }
+
+# Tab bar inside Yazi (if multiple Yazi tabs are open)
+tab_active   = { fg = "#0b0d14", bg = "#4da6ff", bold = true }
+tab_inactive = { fg = "#e6edff", bg = "#1e2235" }
+tab_width    = 1
+
+# Count badges in corner
+count_copied   = { fg = "#0b0d14", bg = "#ffcb47", bold = true }
+count_cut      = { fg = "#0b0d14", bg = "#ff5572", bold = true }
+count_selected = { fg = "#0b0d14", bg = "#3ef08e", bold = true }
+
+# Pane borders (crisp electric blue-gray instead of faint dim gray)
+border_symbol = "│"
+border_style  = { fg = "#5c6bc0" }
+
+[mode]
+normal_main = { fg = "#0b0d14", bg = "#4da6ff", bold = true }
+normal_alt  = { fg = "#4da6ff", bg = "#1e2235", bold = true }
+
+select_main = { fg = "#0b0d14", bg = "#3ef08e", bold = true }
+select_alt  = { fg = "#3ef08e", bg = "#1e2235", bold = true }
+
+unset_main  = { fg = "#0b0d14", bg = "#ff5572", bold = true }
+unset_alt   = { fg = "#ff5572", bg = "#1e2235", bold = true }
+
+[status]
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Progress bar
+progress_label  = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#4da6ff", bg = "#1e2235" }
+progress_error  = { fg = "#ff5572", bg = "#1e2235" }
+
+# Permissions (bright, distinct colors)
+perm_type  = { fg = "#4da6ff", bold = true }
+perm_read  = { fg = "#ffcb47", bold = true }
+perm_write = { fg = "#ff5572", bold = true }
+perm_exec  = { fg = "#3ef08e", bold = true }
+perm_sep   = { fg = "#6c739c" }
+
+[pick]
+border   = { fg = "#00e5ff" }
+active   = { fg = "#ff5572", bold = true }
+inactive = { fg = "#ffffff" }
+
+[input]
+border   = { fg = "#00e5ff" }
+title    = { fg = "#00e5ff", bold = true }
+value    = { fg = "#ffffff" }
+selected = { reversed = true }
+
+[which]
+mask            = { bg = "#0b0d14" }
+cand            = { fg = "#00e5ff", bold = true }
+rest            = { fg = "#8b95c9" }
+desc            = { fg = "#ffffff" }
+separator       = "  "
+separator_style = { fg = "#5c6bc0" }
+
+[filetype]
+rules = [
+  # Directories: bright electric blue + bold so they stand out immediately
+  { url = "*/", fg = "#5ceeff", bold = true },
+
+  # Images & Media
+  { mime = "image/*", fg = "#ffcb47", bold = true },
+  { mime = "{audio,video}/*", fg = "#c77dff", bold = true },
+
+  # Archives
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*}", fg = "#ff5572", bold = true },
+
+  # Documents & PDFs
+  { mime = "application/{pdf,doc,rtf}", fg = "#3ef08e", bold = true },
+
+  # Executables & Scripts
+  { url = "*.sh", fg = "#3ef08e", bold = true },
+
+  # Fallback regular files: pure crisp white instead of dim gray
+  { url = "*", fg = "#f0f4ff" },
+]

@@ -32,22 +32,16 @@ for _, map in ipairs(nav_keys) do
   vim.keymap.set("t", map[1], [[<C-\><C-n><C-w>]] .. map[2], { silent = true, desc = "Switch window " .. map[2] })
 end
 
--- Full Zen Zoom / Unzoom on the main editing window with Alt + z (via Snacks.zen.zoom)
+-- Full Zen Zoom / Unzoom on the currently focused panel with Alt + z (via Snacks.zen.zoom)
 local function toggle_window_zoom()
   local ok, snacks = pcall(require, "snacks")
   if ok and snacks.zen and snacks.zen.zoom then
-    if not snacks.zen.win and _G.focus_main_editor_win then
-      _G.focus_main_editor_win()
-    end
     snacks.zen.zoom()
   else
     if vim.t.window_zoomed then
       vim.cmd("wincmd =")
       vim.t.window_zoomed = false
     else
-      if _G.focus_main_editor_win then
-        _G.focus_main_editor_win()
-      end
       vim.cmd("wincmd |")
       vim.cmd("wincmd _")
       vim.t.window_zoomed = true
@@ -140,24 +134,25 @@ _G.open_project_dir = function(dir, _update_bottom_shell)
   -- 1. Change Neovim global cwd to target folder
   vim.cmd("cd " .. vim.fn.fnameescape(dir))
 
-  -- 2. Update Neo-tree filesystem and git_status sources to the new folder
+  -- 2. Update Neo-tree ONLY if it is already open (do not force-open it when closed)
   pcall(function()
     local manager = require("neo-tree.sources.manager")
     local fs_state = manager.get_state("filesystem")
-    local active_source = (fs_state and fs_state.winid and vim.api.nvim_win_is_valid(fs_state.winid))
-        and "filesystem"
-        or "git_status"
-
-    manager.navigate("filesystem", dir)
-    manager.navigate("git_status", dir)
-    manager.refresh("git_status")
-
-    require("neo-tree.command").execute({
-      action = "show",
-      source = active_source,
-      position = "left",
-      dir = dir,
-    })
+    local gs_state = manager.get_state("git_status")
+    local fs_open = fs_state and fs_state.winid and vim.api.nvim_win_is_valid(fs_state.winid)
+    local gs_open = gs_state and gs_state.winid and vim.api.nvim_win_is_valid(gs_state.winid)
+    if fs_open or gs_open then
+      local active_source = fs_open and "filesystem" or "git_status"
+      manager.navigate("filesystem", dir)
+      manager.navigate("git_status", dir)
+      manager.refresh("git_status")
+      require("neo-tree.command").execute({
+        action = "show",
+        source = active_source,
+        position = "left",
+        dir = dir,
+      })
+    end
   end)
 
   -- 3. Refresh the bottom-left Git Metro panel for the new folder

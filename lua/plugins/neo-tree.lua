@@ -179,6 +179,7 @@ return {
       },
     },
     filesystem = {
+      hijack_netrw_behavior = "disabled",
       filtered_items = {
         visible = true,
         hide_dotfiles = false,

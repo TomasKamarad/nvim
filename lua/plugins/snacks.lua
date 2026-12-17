@@ -65,13 +65,25 @@ local function toggle_bottom_terminal()
 end
 
 return {
-  "folke/snacks.nvim",
-  keys = {
-    {
-      "`",
-      toggle_bottom_terminal,
-      mode = { "n" },
-      desc = "Toggle Bottom Terminal Below Main Editor",
+  {
+    "nvimdev/dashboard-nvim",
+    enabled = function()
+      return vim.env.NVIM_NO_DASHBOARD ~= "1"
+    end,
+  },
+  {
+    "folke/snacks.nvim",
+    opts = {
+      dashboard = { enabled = false },
+      explorer = { replace_netrw = false },
+    },
+    keys = {
+      {
+        "`",
+        toggle_bottom_terminal,
+        mode = { "n" },
+        desc = "Toggle Bottom Terminal Below Main Editor",
+      },
     },
   },
 }

@@ -17,5 +17,9 @@ if [ -n "$sock" ] && [ -S "$sock" ]; then
     nvim --server "$sock" --remote-expr "v:lua.open_file_in_editor('${vim_str}')" >/dev/null
   fi
 else
-  exec nvim "$target"
+  if [ -d "$target" ]; then
+    cd "$target" && exec env NVIM_NO_DASHBOARD=1 nvim
+  else
+    exec nvim "$target"
+  fi
 fi

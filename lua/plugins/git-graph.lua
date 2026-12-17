@@ -566,13 +566,6 @@ function M.open_sidebar(allow_standalone)
   if vim.api.nvim_win_is_valid(prev) then vim.api.nvim_set_current_win(prev) end
 end
 
-vim.api.nvim_create_autocmd("VimEnter", {
-  once = true,
-  callback = function()
-    vim.defer_fn(function() M.open_sidebar(false) end, 400)
-  end,
-})
-
 vim.api.nvim_create_autocmd("DirChanged", {
   callback = function(ev)
     if M.timer then M.timer:stop() end

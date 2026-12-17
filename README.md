@@ -2,19 +2,20 @@
 
 Personal Neovim setup based on [LazyVim](https://github.com/LazyVim/LazyVim), with custom Git Metro sidebar, Neo-tree Git staging, Neogit, Diffview, Sidekick (`agy`), and Yazi integration.
 
-## Fresh PC One-Step Setup
+## Fresh PC One-Step Setup (Neovim + Kitty + Yazi)
 
-Push `~/.config/nvim` to your own Git repository, then on any new machine run:
+On any new machine, run one command:
 
 ```bash
-git clone <your-repo-url> ~/.config/nvim && ~/.config/nvim/install.sh
+git clone https://github.com/TomasKamarad/nvim.git ~/.config/nvim && ~/.config/nvim/install.sh
 ```
 
 `install.sh` automatically:
-1. Installs missing core packages (`git`, `ripgrep`, `fd-find`, `pandoc`, `python3-rich`, `xdg-utils`) on Debian/Ubuntu.
-2. Links the config to `~/.config/nvim` (backing up any existing config).
-3. Installs `~/.local/bin/nvim-open` for Yazi RPC integration.
-4. Runs `nvim --headless "+Lazy! sync" +qa` to bootstrap LazyVim and install all plugins pinned in `lazy-lock.json`.
+1. Installs missing core packages (`git`, `ripgrep`, `fd-find`, `pandoc`, `python3-rich`, `xdg-utils`, `kitty`) on Debian/Ubuntu.
+2. Links `~/.config/nvim`, `~/.config/kitty` (`dotfiles/kitty`), and `~/.config/yazi` (`dotfiles/yazi`) — backing up any existing configs.
+3. Sets **Kitty** as your default system terminal (`update-alternatives` + GNOME `gsettings`, so `Ctrl+Alt+T` opens Kitty).
+4. Installs `~/.local/bin/nvim-open` for Yazi ↔ Neovim RPC integration.
+5. Runs `nvim --headless "+Lazy! sync" +qa` to bootstrap LazyVim and install all plugins pinned in `lazy-lock.json`.
 
 ---
 
@@ -47,7 +48,7 @@ git clone <your-repo-url> ~/.config/nvim && ~/.config/nvim/install.sh
 | --- | --- | --- |
 | `Alt + h / j / k / l` | Normal, Insert, Terminal | Switch window/panel (works out of Yazi/bash terminals) |
 | `Alt + Arrow Keys` | Normal, Insert, Terminal | Switch window/panel |
-| `Alt + z` | Normal, Insert, Terminal | Full Zen Zoom / Unzoom on the main editing window (hides Explorer, Git Metro & Sidekick; press again to restore) |
+| `Alt + z` | Normal, Insert, Terminal | Full Zen Zoom / Unzoom on the currently focused panel (press again to restore) |
 | `` ` `` | Normal | Toggle **Snacks bottom terminal panel** (supports Yazi RPC reload; press `Ctrl+\`` then `` ` `` to hide) |
 | `gcc` | Normal | Toggle comment on the current line (all languages) |
 | `gc` | Visual | Toggle comment on the selected lines (all languages) |
