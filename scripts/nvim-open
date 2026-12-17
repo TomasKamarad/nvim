@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+target="$(realpath "$1")"
+sock="${NVIM_SOCKET:-${NVIM:-}}"
+
+if [ -n "$sock" ] && [ -S "$sock" ]; then
+  # Escape single quotes for Vimscript string literal
+  vim_str="${target//\'/\'\'}"
+
+  if [ -d "$target" ]; then
+    # If invoked from inside an embedded Neovim terminal (e.g. Yazi), don't inject `cd` into Yazi's TUI
+    if [ -n "$NVIM_TERM" ]; then
+      nvim --server "$sock" --remote-expr "v:lua.open_project_dir('${vim_str}', v:false)" >/dev/null
+    else
+      nvim --server "$sock" --remote-expr "v:lua.open_project_dir('${vim_str}', v:true)" >/dev/null
+    fi
+  else
+    nvim --server "$sock" --remote-expr "v:lua.open_file_in_editor('${vim_str}')" >/dev/null
+  fi
+else
+  exec nvim "$target"
+fi
